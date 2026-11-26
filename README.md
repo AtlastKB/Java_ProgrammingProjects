@@ -25,6 +25,8 @@ As for my programming skills, I am still a beginner with a basic understanding o
 
 [Laboratory Task 2: 3D Array](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%202)
 
+[Laboratory Task 3: Methods](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%203)
+
 ## **PROGRAMMING LANGUAGES**
 - Java
 - HTML
