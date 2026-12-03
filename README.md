@@ -20,7 +20,7 @@ As for my programming skills, I am still a beginner with a basic understanding o
 
 <br>
 
-** MIDTERM PROJECTS
+## **MIDTERM PROJECTS**
 | Lab | Focus | Folder |
 | :--- | :--- | :--- |
 | Task 1 | 2D Arrays | [Open LabTask 1](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%201) |
