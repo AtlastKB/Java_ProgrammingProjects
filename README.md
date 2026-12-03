@@ -28,6 +28,8 @@ As for my programming skills, I am still a beginner with a basic understanding o
 | Task 3 | Methods | [Open LabTask 3](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%203) |
 | Task 4 | Methods, Packages, and Recursion | [Open LabTask 4](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%204) |
 
+<br>
+
 ## **PROGRAMMING LANGUAGES**
 - Java
 - HTML
