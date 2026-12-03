@@ -20,14 +20,12 @@ As for my programming skills, I am still a beginner with a basic understanding o
 
 <br>
 
-## **MIDTERM PROJECTS**
-[Laboratory Task 1: 2D Array](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%201)
-
-[Laboratory Task 2: 3D Array](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%202)
-
-[Laboratory Task 3: Methods](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%203)
-
-[Laboratory Task 4: Managing Java Class Package with Methods and Recursion Task](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%204)
+| Lab | Focus | Folder |
+| :--- | :--- | :--- |
+| Task 1 | 2D Arrays | [Open LabTask 1](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%201) |
+| Task 2 | 3D Arrays | [Open LabTask 2](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%202) |
+| Task 3 | Methods | [Open LabTask 3](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%203) |
+| Task 4 | Packages and Recursion | [Open LabTask 4](https://github.com/AtlastKB/Java_ProgrammingProjects/tree/main/Midterm/LabTask%204) |
 
 ## **PROGRAMMING LANGUAGES**
 - Java
